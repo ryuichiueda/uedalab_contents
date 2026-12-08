@@ -26,6 +26,10 @@ Each year means the academic year in Japan, which starts from April and ends in 
 
 ### Conference proceeding (non-peer-reviewed)
 
+* 渡会優太, 上田隆一, 林原靖男: 屋外モビリティにおける事前地図を用いない分岐路での進行方向決定 ─画像特徴量を用いた Particle Filter on Episode─, 計測自動制御学会第27回システムインテグレーション部門講演会, pp.4901-4904, 2026.
+* 白井創真, 上田隆一, 林原靖男: ゼロショットセグメンテーションのリアルタイム化 -自律移動ロボットによる実環境での検証-, 計測自動制御学会第27回システムインテグレーション部門講演会, pp.4294-4297, 2026.
+* 永木悠暉, 林原靖男, 上田隆一: 価値反復による移動ロボットの経路計画への移動物体の位置予測の組み込み, 計測自動制御学会第27回システムインテグレーション部門講演会, pp.4282-4286, 2026.
+* 茂郁良, 入江清, 上田隆一: 凍結した行動基盤モデルによるヒューマノイドロボットの起き上がり制御 —潜在変数の切替による経由姿勢と最終方位の指定—, 計測自動制御学会第27回システムインテグレーション部門講演会, pp.2164-2169, 2026.
 * 鷲尾優作, 石橋高, 石丸亮, 小林正規, 千秋博紀, 原田徹郎, 山田学, 中山大輔, 趙孟佑, 上田隆一, 荒井朋子: 超小型アポフィス着陸機CubeLander EMにおける探査機・子機インターフェイス設計と課題, 第70回宇宙科学技術連合講演会, 2F03, 2026.
 * Washio Yusaku, Daiki Usami, Yusuke Kumagai, Anju Sasaki, Yosuke Sadasue, Tomonori Sekiguchi, Ryo Mizuochi, Haruki Ito, Ko Ishibashi, Ryo Ishimaru, Kobayashi Masanori, Hiroki Senshu, Tetsuro Harada, Manabu Yamada, Mengu Cho,, Daisuke Nakayama,, Schulz Victor Hugo, Corodova-Alarcon Jose Rodrigo, Ryuichi Ueda, Tomoko Arai: CubeLander: 6U CubeSat-Based Lander Design for Apophis, JpGU-AGU Joint Meeting, PPS09-P04, 2026. 
 * *Tomoko Arai, Tetsuro Harada, Ko Ishibashi, Manabu Yamada, Hiroki Senshu, Masanori Kobayashi, Ryo Ishimaru, Daisuke Nakayama,, Tomonori Sekiguchi, Yosuke Sadasue, Yusaku Washio, Ryo Mizuochi, Daiki Usami, Haruki Ito, Anju Sasaki, Schulz Victor Hugo, Corodova-Alarcon Jose Rodrigo, Ryuichi Ueda, Mengu Cho: Project Apophis: the world's first Academic-Commercial collaboration asteroid mission, JpGU-AGU Joint Meeting, PPS09-P06, 2026. 
